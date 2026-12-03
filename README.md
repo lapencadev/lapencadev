@@ -17,7 +17,7 @@
 - ✍️<a href="https://medium.com/@lapencadev">Escribo en Medium</a>
 - 💬English philologist
 - 🎙️Soprano
-
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=lapencadev&theme=0)](https://git-wrapped.com/profiles/lapencadev)
 🔸Estudié filología inglesa y estuve trabajando casi seis años en logística. En 2022 lo dejé todo para reencontrarme con el mundillo tech (lo que siempre había querido en realidad) y me uní a un bootcamp de Java. Ahí empezó mi andadura como desarrolladora fullstack y proxy product owner, y desde hace un tiempo me dedico 100% a backend. En 2026 terminé el Grado Superior de DAM. Además, fui speaker en T3chfest Madrid 2024, ayudo a otras mujeres a través de mentorías con [Step4ward](https://step4ward.es/) y me gusta compartir lo que aprendo en [Medium](https://medium.com/@lapencadev).
 
 <div align="center">
